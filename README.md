@@ -54,7 +54,7 @@ Please cite **both** the manuscript and this archived code/data deposit:
   M.E. Loik, D. Simberloff, and L.A. Meyerson. (2026). Code and data for
   "Demographic and physiological models of Hutchinson's fundamental niche
   predict the occurrence of non-native species" (Version 1.0.0) [Data set].
-  Zenodo. [FILL IN: Zenodo DOI].
+  Zenodo. DOI: 10.5281/zenodo.20415202.
 
 See `CITATION.cff` for machine-readable citation metadata.
 
@@ -323,7 +323,7 @@ To create the archive (see <https://docs.github.com/en/repositories/archiving-a-
 **Suggested Data/Code Availability Statement for the manuscript:**
 
 > The R code and data needed to reproduce all analyses and figures are openly
-> available in a Zenodo archive at [FILL IN: Zenodo DOI]. The code is licensed
+> available in a Zenodo archive at DOI: 10.5281/zenodo.20415202. The code is licensed
 > under the MIT License and the data under CC BY 4.0. Medfly occurrence records
 > were obtained from GBIF (<https://doi.org/10.15468/dl.r4ttzx>); house sparrow
 > occurrences are derived from the eBird Basic Dataset.
