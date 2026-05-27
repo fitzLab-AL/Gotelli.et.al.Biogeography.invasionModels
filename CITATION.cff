@@ -1,0 +1,97 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite both the software (this repository) and the associated manuscript."
+title: "Code and data for: Demographic and physiological models of Hutchinson's fundamental niche predict the occurrence of non-native species"
+abstract: >-
+  R code and data reproducing the analyses in the associated manuscript:
+  demographic and physiological models of the intrinsic rate of population
+  increase for three non-native species (medfly, Ceratitis capitata; house
+  sparrow, Passer domesticus; and cheatgrass, Bromus tectorum), with maps of
+  predicted population growth and validation against occurrence records.
+type: software
+authors:
+  - family-names: "Gotelli"
+    given-names: "Nicholas J."
+    affiliation: "Department of Biology, University of Vermont, Burlington, VT, USA"
+    orcid: "https://orcid.org/0000-0002-5409-7456"
+  - family-names: "Fitzpatrick"
+    given-names: "Matthew C."
+    affiliation: "Appalachian Lab, University of Maryland Center for Environmental Science, Frostburg, MD, USA"
+  - family-names: "Merow"
+    given-names: "Cory"
+    affiliation: "Eversource Energy Center and Ecology and Evolutionary Biology, University of Connecticut, Storrs, CT, USA"
+  - family-names: "Lockwood"
+    given-names: "Julie L."
+    affiliation: "Department of Ecology, Evolution and Natural Resources, Rutgers University, New Brunswick, NJ, USA"
+  - family-names: "Boardman"
+    given-names: "Leigh"
+    affiliation: "Department of Biological Sciences, University of Memphis, Memphis, TN, USA"
+  - family-names: "Krause"
+    given-names: "Jesse S."
+    affiliation: "Department of Biology, University of Nevada Reno, Reno, NV, USA"
+  - family-names: "Lau"
+    given-names: "Jennifer A."
+    affiliation: "Department of Biology, Indiana University, Bloomington, IN, USA"
+  - family-names: "Angilletta"
+    given-names: "Michael J."
+    name-suffix: "Jr."
+    affiliation: "School of Life Sciences, Arizona State University, Tempe, AZ, USA"
+  - family-names: "Griffith"
+    given-names: "Alden B."
+    affiliation: "Environmental Studies Department, Wellesley College, Wellesley, MA, USA"
+  - family-names: "Loik"
+    given-names: "Michael E."
+    affiliation: "Department of Environmental Studies, University of California, Santa Cruz, CA, USA"
+  - family-names: "Simberloff"
+    given-names: "Daniel"
+    affiliation: "Department of Ecology and Evolutionary Biology, University of Tennessee, Knoxville, TN, USA"
+  - family-names: "Meyerson"
+    given-names: "Laura A."
+    affiliation: "Department of Natural Resources Science, University of Rhode Island, Kingston, RI, USA"
+    orcid: "https://orcid.org/0000-0002-1283-3865"
+version: "1.0.0"
+date-released: "2026-05-22"
+license: MIT
+repository-code: "https://github.com/fitzLab-AL/gotelli.et.al.invasionModels"
+keywords:
+  - invasion ecology
+  - fundamental niche
+  - population growth rate
+  - intrinsic rate of increase
+  - species distribution
+  - Ceratitis capitata
+  - Passer domesticus
+  - Bromus tectorum
+preferred-citation:
+  type: article
+  title: "Demographic and physiological models of Hutchinson's fundamental niche predict the occurrence of non-native species"
+  authors:
+    - family-names: "Gotelli"
+      given-names: "Nicholas J."
+      orcid: "https://orcid.org/0000-0002-5409-7456"
+    - family-names: "Fitzpatrick"
+      given-names: "Matthew C."
+    - family-names: "Merow"
+      given-names: "Cory"
+    - family-names: "Lockwood"
+      given-names: "Julie L."
+    - family-names: "Boardman"
+      given-names: "Leigh"
+    - family-names: "Krause"
+      given-names: "Jesse S."
+    - family-names: "Lau"
+      given-names: "Jennifer A."
+    - family-names: "Angilletta"
+      given-names: "Michael J."
+      name-suffix: "Jr."
+    - family-names: "Griffith"
+      given-names: "Alden B."
+    - family-names: "Loik"
+      given-names: "Michael E."
+    - family-names: "Simberloff"
+      given-names: "Daniel"
+    - family-names: "Meyerson"
+      given-names: "Laura A."
+      orcid: "https://orcid.org/0000-0002-1283-3865"
+  journal: "Biogeography"
+  year: 2026
+  # doi: "[FILL IN: article DOI, once assigned]"

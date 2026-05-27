@@ -1,0 +1,39 @@
+DATA LICENSE
+================================================================================
+
+The data files in this repository -- specifically the contents of the
+inputs/ and outputs/ folders -- are licensed under the
+
+    Creative Commons Attribution 4.0 International License (CC BY 4.0)
+
+You are free to:
+  * Share  -- copy and redistribute the material in any medium or format
+  * Adapt  -- remix, transform, and build upon the material for any purpose,
+              even commercially
+
+Under the following terms:
+  * Attribution -- You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor endorses
+    you or your use.
+
+Full license deed:        https://creativecommons.org/licenses/by/4.0/
+Full legal code:          https://creativecommons.org/licenses/by/4.0/legalcode
+
+--------------------------------------------------------------------------------
+HOW TO ATTRIBUTE
+--------------------------------------------------------------------------------
+If you use these data, please cite the associated manuscript and the archived
+release of this repository. See README.md ("How to cite") and CITATION.cff.
+
+--------------------------------------------------------------------------------
+THIRD-PARTY DATA
+--------------------------------------------------------------------------------
+Some input files are derived from third-party datasets that carry their own
+terms of use. The CC BY 4.0 license above applies to this compilation; the
+original sources should be credited as listed in README.md ("Data sources and
+provenance"). Third-party sources include GBIF, eBird (Cornell Lab of
+Ornithology), Larson & Tuor (2021), WorldClim, GADM, NSIDC, and Daymet.
+
+NOTE: The CODE in this repository (the R scripts) is licensed separately under
+the MIT License. See the LICENSE file.
